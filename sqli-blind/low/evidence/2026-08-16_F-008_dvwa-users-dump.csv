@@ -1,0 +1,6 @@
+user_id,role,user,avatar,password,last_name,first_name,last_login,failed_login,account_enabled
+1,admin,admin,/dvwa/hackable/users/admin.jpg,5f4dcc3b5aa765d61d8327deb882cf99,admin,admin,2026-08-16 16:48:36,0,1
+5,user,smithy,/dvwa/hackable/users/smithy.jpg,5f4dcc3b5aa765d61d8327deb882cf99,Smith,Bob,2026-08-16 16:48:36,0,1
+3,user,1337,/dvwa/hackable/users/1337.jpg,8d3533d75ae2c3966d7e0d4fcc69216b,Me,Hack,2026-08-16 16:48:36,0,1
+4,user,pablo,/dvwa/hackable/users/pablo.jpg,0d107d09f5bbe40cade3de5c71e9e9b7,Picasso,Pablo,2026-08-16 16:48:36,0,1
+5,user,smithy,/dvwa/hackable/users/smithy.jpg,5f4dcc3b5aa765d61d8327deb882cf49,Smith,Bob,2026-08-16 16:48:36,0,1

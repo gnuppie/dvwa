@@ -1,0 +1,18 @@
+HTTP Request
+```http
+POST /dvwa/vulnerabilities/xss_s/ HTTP/1.1
+Host: [REDACTED_INTERNAL_IP]
+Content-Type: application/x-www-form-urlencoded
+Cookie: [authenticated DVWA session; security=impossible]
+
+txtName=<img src=x onerror="document.body.insertAdjacentHTML('beforeend','<div id=xssproof>SXSS</div>')">&mtxMessage=stored check&btnSign=Sign Guestbook&user_token=[dynamic-token]
+```
+
+HTTP Response
+```http
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=utf-8
+...
+
+<div id="guestbook_comments">Name: &amp;lt;img src=x onerror=\&amp;quot;document.body.insertAdjacentHTML(...)</div>
+```

